@@ -43,4 +43,4 @@ $ *** Created data.js ***
 ![image1](https://github.com/cjdw94/CS-5551-Tutorial6/blob/master/img/customer_remove_func_3.PNG?raw=true )
 
 # Conclusion
-That concludes our implementation for Lab 5.  We successfully met all requirements, and we will continue to learn and grow with Angular/Ionic.
+That concludes our implementation for Lab 6.  We successfully met all requirements, and we will continue to learn and grow with Express, as well as fs, yargs, and lodash.
